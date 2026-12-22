@@ -1,0 +1,31 @@
+﻿{
+    "$schema":  "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+    "name":  "english-lesson-web-slides",
+    "version":  "0.1.0",
+    "description":  "Create interactive web slide lessons from English textbook PDFs and presentation references.",
+    "author":  {
+                   "name":  "rhdgksdnf1020-boop",
+                   "url":  "https://github.com/rhdgksdnf1020-boop"
+               },
+    "homepage":  "https://github.com/rhdgksdnf1020-boop/aaaa",
+    "repository":  "https://github.com/rhdgksdnf1020-boop/aaaa",
+    "keywords":  [
+                     "english",
+                     "education",
+                     "lesson",
+                     "slides",
+                     "skills"
+                 ],
+    "extensions":  {
+                       "com.openai":  {
+                                          "interface":  {
+                                                            "displayName":  "English Lesson Web Slides",
+                                                            "shortDescription":  "Build interactive lesson decks from textbook PDFs",
+                                                            "longDescription":  "Turn English textbook and presentation reference materials into teachable interactive web slide decks with explanations, translations, practice, visual styling, and downloadable bundles.",
+                                                            "developerName":  "rhdgksdnf1020-boop",
+                                                            "category":  "Education \u0026 Research",
+                                                            "websiteURL":  "https://github.com/rhdgksdnf1020-boop/aaaa"
+                                                        }
+                                      }
+                   }
+}
